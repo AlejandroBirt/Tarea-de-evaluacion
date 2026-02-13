@@ -1,0 +1,136 @@
+# ============================
+# UNITY GENERATED FILES
+# ============================
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Unity cache
+UserSettings/
+
+# Crash reports
+sysinfo.txt
+
+# ============================
+# VISUAL STUDIO / RIDER
+# ============================
+
+# VS cache
+.vs/
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+
+# JetBrains Rider
+.idea/
+*.unityproj
+
+# ============================
+# OS GENERATED FILES
+# ============================
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# ============================
+# UNITY ASSET STORE / PACKAGES
+# ============================
+
+# Asset Store tools
+Assets/AssetStoreTools*
+
+# ============================
+# TEXTMESH PRO
+# ============================
+
+# Auto-generated TMP files
+Assets/TextMesh Pro/**/*.asset
+Assets/TextMesh Pro/**/*.meta
+
+# ============================
+# ADDRESSABLES
+# ============================
+
+# Addressables build path
+Assets/AddressableAssetsData/*/bin/
+Assets/AddressableAssetsData/*/obj/
+
+# ============================
+# COLLAB / PLASTIC SCM
+# ============================
+
+# Unity Collaborate
+.collab/
+
+# Plastic SCM
+.plastic/
+
+# ============================
+# OTHER UNITY GENERATED FILES
+# ============================
+
+# Auto-generated Animation stuff
+*.anim.meta
+
+# Lightmaps
+Assets/**/Lightmap-*.exr
+Assets/**/Lightmap-*.png
+
+# GI cache
+Library/GI/
+
+# ============================
+# BUILD ARTIFACTS
+# ============================
+
+*.apk
+*.aab
+*.xcodeproj
+*.xcworkspace
+*.ipa
+
+# ============================
+# LOGS / TEMP
+# ============================
+
+*.log
+*.stacktrace
+
+# ============================
+# PACKAGES
+# ============================
+
+# Unity Package Manager
+Packages/com.unity.package-manager-ui/
+
+# ============================
+# GIT LFS (OPTIONAL)
+# ============================
+
+# If using Git LFS, ignore local LFS cache
+.lfs/

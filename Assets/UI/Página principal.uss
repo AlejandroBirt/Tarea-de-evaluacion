@@ -1,0 +1,98 @@
+:root {
+}
+
+.boton {
+    align-items: stretch;
+    justify-content: flex-end;
+    align-self: center;
+    align-content: flex-end;
+    background-color: rgb(0, 110, 124);
+    border-left-color: rgb(0, 110, 124);
+    border-right-color: rgb(0, 110, 124);
+    border-top-color: rgb(0, 110, 124);
+    border-bottom-color: rgb(0, 110, 124);
+    border-top-width: 3px;
+    border-right-width: 3px;
+    border-bottom-width: 3px;
+    border-left-width: 3px;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    border-bottom-left-radius: 4px;
+    transform-origin: center;
+    top: 55%;
+    right: 0%;
+    bottom: 0%;
+    left: 0%;
+    position: relative;
+    width: 25%;
+    height: 5%;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    -unity-font-definition: url("project://database/Assets/Fonts/Now/Now-Medium.otf?fileID=12800000&guid=c21398767925c354d9a53ab65fcbc127&type=3#Now-Medium");
+}
+
+.boton:hover {
+    background-color: rgb(0, 46, 52);
+    color: rgb(0, 204, 230);
+    border-left-color: rgb(0, 204, 230);
+    border-right-color: rgb(0, 204, 230);
+    border-top-color: rgb(0, 204, 230);
+    border-bottom-color: rgb(0, 204, 230);
+    font-size: 20px;
+    position: relative;
+    text-overflow: clip;
+}
+
+.sonido {
+}
+
+.accesibilidad {
+}
+
+.sonido:hover {
+    background-image: url("project://database/Assets/Sprite/SON.BLA.png?fileID=21300000&guid=fcabf89a5ff5c2f4d85758221b0a451e&type=3#SON.BLA");
+    -unity-background-image-tint-color: rgb(140, 201, 36);
+}
+
+.accesibilidad:hover {
+    background-image: url("project://database/Assets/Sprite/ACCES.BLA.png?fileID=21300000&guid=54e56008cc5ffa141ba6b7ff411ab52d&type=3#ACCES.BLA");
+    -unity-background-image-tint-color: rgb(140, 201, 36);
+    color: rgb(0, 204, 230);
+}
+
+.tamanoFuente {
+    background-color: rgb(0, 110, 124);
+    -unity-background-scale-mode: stretch-to-fill;
+    border-left-color: rgb(255, 255, 255);
+    border-right-color: rgb(255, 255, 255);
+    border-top-color: rgb(255, 255, 255);
+    border-bottom-color: rgb(255, 255, 255);
+    width: 25%;
+    height: 25%;
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-left-radius: 1px;
+    border-top-right-radius: 1px;
+    border-bottom-right-radius: 1px;
+    border-bottom-left-radius: 1px;
+}
+
+.tamanoFuente:hover {
+    background-color: rgb(140, 201, 36);
+    -unity-background-image-tint-color: rgb(140, 201, 36);
+    border-left-color: rgb(140, 201, 36);
+    border-right-color: rgb(140, 201, 36);
+    border-top-color: rgb(140, 201, 36);
+    border-bottom-color: rgb(140, 201, 36);
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+    border-top-left-radius: 1px;
+    border-top-right-radius: 1px;
+    border-bottom-right-radius: 1px;
+    border-bottom-left-radius: 1px;
+}
